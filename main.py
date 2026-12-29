@@ -45,3 +45,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Revision 2026-12-29: re-ran on all five kit examples, byte-identical.
